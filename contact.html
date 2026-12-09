@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact | BELLEFOOD</title>
+<meta name="description" content="Contact Bellefood in Lagos for meal orders, bulk and event catering, and delivery questions. Fastest on WhatsApp.">
+<meta name="theme-color" content="#FFF8F0">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BELLEFOOD">
+<meta property="og:title" content="Contact | BELLEFOOD">
+<meta property="og:description" content="Contact Bellefood in Lagos for meal orders, bulk and event catering, and delivery questions. Fastest on WhatsApp.">
+<meta property="og:image" content="assets/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.min.css">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="contact">
+<div id="bf-header"></div>
+
+<main>
+<section class="page-hero" data-spin>
+  <img class="mark" src="assets/img/logo-full.png" alt="" aria-hidden="true">
+  <div class="container-bf">
+    <p class="bf-eyebrow mb-2">Get in touch</p>
+    <h1 class="bf-display mb-3">Contact Bellefood</h1>
+    <p class="bf-lead">Have a craving, a bulk event enquiry or a delivery question? Reach us fastest on WhatsApp or send us a message below.</p>
+  </div>
+</section>
+
+<section class="section" style="border-top:0">
+  <div class="container-bf">
+    <div class="row g-4 g-lg-5">
+      <div class="col-lg-5 d-flex flex-column gap-3">
+        <div class="wa-card" data-tilt-in>
+          <div class="d-flex align-items-center gap-3 mb-3">
+            <span class="icon-tile" style="background:#E3F3EA;color:var(--bf-wa)"><i class="bi bi-whatsapp"></i></span>
+            <div><h2 class="bf-h3 mb-0" style="font-size:1.2rem">Order &amp; chat on WhatsApp</h2><small class="text-variant">Our primary ordering and support channel</small></div>
+          </div>
+          <p class="text-variant">Place meal orders, confirm delivery timelines, or request custom event platters directly with our kitchen team.</p>
+          <a class="btn btn-wa w-100" href="https://wa.me/2348000000000?text=Hello%20BELLEFOOD%2C%20I%20have%20an%20enquiry." target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i>Message Bellefood on WhatsApp</a>
+        </div>
+        <div class="bf-card channel" data-tilt-in data-delay="1"><span class="icon-tile"><i class="bi bi-telephone"></i></span><div><h3>Telephone</h3><p>+234 800 000 0000</p><a class="btn-link-bf" href="tel:+2348000000000">Call Kitchen Now</a></div></div>
+        <div class="bf-card channel" data-tilt-in data-delay="2"><span class="icon-tile"><i class="bi bi-instagram"></i></span><div><h3>Instagram</h3><p>Daily specials, plating inspiration and behind the scenes</p><a class="btn-link-bf" href="https://www.instagram.com/bellefoodlagos_/" target="_blank" rel="noopener">@bellefoodlagos_</a></div></div>
+        <div class="bf-card channel" data-tilt-in data-delay="3"><span class="icon-tile"><i class="bi bi-geo-alt"></i></span><div><h3>Business location</h3><p class="mb-0">Lagos, Nigeria. Our kitchen address is shared when you place an order.</p></div></div>
+        <div class="bf-card channel" data-tilt-in data-delay="4"><span class="icon-tile"><i class="bi bi-clock"></i></span><div><h3>Opening hours</h3><p class="mb-0">Orders are open around the clock on WhatsApp. Our team confirms kitchen availability for your preferred time.</p></div></div>
+      </div>
+
+      <div class="col-lg-7">
+        <div class="bf-card p-4 p-lg-5" data-tilt-in>
+          <h2 class="bf-h2 mb-2">Send Us an Enquiry</h2>
+          <p class="text-variant mb-4">Planning an office lunch, family celebration or custom tray? Fill out the form below.</p>
+          <div id="enquiry-success" class="confirm" hidden role="status">
+            <h3 class="bf-h3 mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Enquiry received</h3>
+            <p class="mb-3">Thank you for contacting Bellefood. For urgent orders, please tap the WhatsApp button.</p>
+            <a class="btn btn-wa" href="https://wa.me/2348000000000" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i>Chat on WhatsApp</a>
+          </div>
+          <form id="contact-form" novalidate>
+            <div class="row g-3">
+              <div class="col-sm-6"><label class="form-label" for="c-name">Your name</label><input class="form-control" id="c-name" name="name" type="text" required placeholder="e.g. Adebayo Ogunleye" autocomplete="name"></div>
+              <div class="col-sm-6"><label class="form-label" for="c-phone">Phone / WhatsApp number</label><input class="form-control" id="c-phone" name="phone" type="tel" required placeholder="e.g. 0803 123 4567" autocomplete="tel"></div>
+              <div class="col-12"><label class="form-label" for="c-topic">Enquiry topic</label>
+                <select class="form-select" id="c-topic" name="topic"><option>Food Order / Menu Question</option><option>Bulk / Event Catering Order</option><option>Delivery Area Enquiry</option><option>Feedback &amp; General Enquiry</option></select></div>
+              <div class="col-12"><label class="form-label" for="c-msg">Message</label><textarea class="form-control" id="c-msg" name="message" rows="4" required placeholder="Tell us what meals you are interested in, your preferred date, or your Lagos delivery area"></textarea></div>
+              <div class="col-12"><button class="btn btn-bf" type="submit">Send Enquiry</button></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<div id="bf-footer"></div>
+
+<script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script src="js/motion.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>
